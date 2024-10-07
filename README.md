@@ -26,3 +26,5 @@ Personajes: Los primeros bocetos de los personajes en pixel art ya están creado
 Escenarios: Se han utilizado assets de pixel art de la tienda de Unity para construir los primeros escenarios.
 Movimiento del Personaje: La programación básica del movimiento del personaje está completa, incluyendo caminar, saltar e interacción con plataformas.
 Mini-juegos: Se está trabajando en la lógica de los mini-juegos, con prototipos iniciales de desafíos de tipo Tetris y rompecabezas lógicos.
+
+![Captura de pantalla 2024-10-04 173112](https://github.com/user-attachments/assets/51aa2d69-a8f0-4fda-a954-46d93acff454)
