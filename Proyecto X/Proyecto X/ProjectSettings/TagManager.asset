@@ -41,9 +41,9 @@ TagManager:
   - name: Default
     uniqueID: 0
     locked: 0
-  - name: ESCENARIO
-    uniqueID: 2577733445
-    locked: 0
   - name: FONDO
     uniqueID: 3428746681
+    locked: 0
+  - name: ESCENARIO
+    uniqueID: 2577733445
     locked: 0
