@@ -1,30 +1,41 @@
-# ProyectoX
-Proyecto X
+# Proyect X
+Celina Quest (Proyect X)
 
-Descripción del Proyecto
-Este videojuego 2D, desarrollado en Unity, tiene como objetivo ofrecer una experiencia divertida y desafiante, donde el jugador deberá superar una serie de niveles basados en mini-juegos que estimulan habilidades cognitivas. Combinando mecánicas inspiradas en Tetris, juegos de mesa y acertijos de lógica, el juego promueve el ejercicio mental mientras ofrece entretenimiento retro con un estilo visual en pixel art.
+A retro 2D pixel-art video game developed in **Unity** that combines classic arcade mechanics with brain-training challenges. Players progress through a variety of mini-games designed to test memory, logic, and problem-solving skills.
 
-Características Principales
-Estilo Visual: Pixel art con un diseño retro 2D.
-Niveles: Cada nivel presenta diferentes mini-juegos que desafían la memoria, lógica y resolución de problemas.
+---
 
-Tipos de Mini-juegos:
-Desafíos tipo Tetris.
-Juegos de mesa vs NPC.
-Acertijos lógicos.
-Personajes y Animaciones: El personaje principal tiene múltiples animaciones, desde caminar y saltar hasta interactuar con los diferentes elementos del juego.
-Progresión: Los jugadores desbloquean nuevos niveles al completar desafíos y acumular puntuaciones.
+## 📖 About the Project
 
-Tecnologías Utilizadas
-Unity: Motor de desarrollo de videojuegos.
-C#: Lenguaje de programación para la lógica del juego.
-Aseprite: Para la creación de sprites y animaciones en pixel art.
-GitHub: Control de versiones y colaboración en equipo.
+This project aims to deliver a fun and challenging experience where every level introduces a unique cognitive mini-game. By blending mechanics inspired by **Tetris**, **board games**, and **logic puzzles**, the game promotes mental exercise wrapped in a nostalgic pixel-art aesthetic.
 
-Estado Actual del Proyecto
-Personajes: Los primeros bocetos de los personajes en pixel art ya están creados, con animaciones en desarrollo.
-Escenarios: Se han utilizado assets de pixel art de la tienda de Unity para construir los primeros escenarios.
-Movimiento del Personaje: La programación básica del movimiento del personaje está completa, incluyendo caminar, saltar e interacción con plataformas.
-Mini-juegos: Se está trabajando en la lógica de los mini-juegos, con prototipos iniciales de desafíos de tipo Tetris y rompecabezas lógicos.
+## ✨ Key Features
+
+* **Retro Visual Style:** Hand-crafted 2D pixel art design.
+* **Cognitive Mini-Games:** Diverse levels that challenge memory, logic, and problem-solving, including:
+  * 🧱 Tetris-style block challenges
+  * 🎲 Strategic board games against NPCs
+  * 🧩 Logic puzzles and riddles
+* **Expressive Character Animations:** Fluid animations for walking, jumping, and interacting with the environment.
+* **Level Progression:** Unlock new stages by completing challenges and accumulating high scores.
+
+## 🛠️ Technologies Used
+
+* **Engine:** [Unity](https://unity.com)
+* **Programming Language:** C#
+* **Art & Animation:** [Aseprite](https://aseprite.org)
+* **Version Control:** Git & GitHub
+
+## 🚧 Current Development Status
+
+* **Characters:** Initial pixel-art character sketches are complete; animations are currently in progress.
+* **Environments:** Early levels built using pixel-art assets from the Unity Asset Store.
+* **Player Movement:** Core movement mechanics (walking, jumping, and platform interaction) are fully implemented.
+* **Mini-Games:** Actively developing game logic, with early playable prototypes for Tetris-style challenges and logic puzzles.
+
+---
+
+## 🚀 Getting Started
+
 
 ![Captura de pantalla 2024-10-04 173112](https://github.com/user-attachments/assets/51aa2d69-a8f0-4fda-a954-46d93acff454)
